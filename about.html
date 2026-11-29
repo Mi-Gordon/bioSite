@@ -1,66 +1,105 @@
+<!--
+Mike Gordon
+CSD-340 bioSite
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CSD340 bioSite Assignment">
-    <meta name="keywords" content="submission, max-points">
-    <meta name="robots" content="nofollow">
+    <meta name="description" content="Learn more about Brianna Gordon, her story, and the causes that matter to her.">
     <title>Brianna Gordon | About</title>
     <link rel="stylesheet" href="styling.css">
 </head>
 <body>
-    <header>
-        <div id="logo">
-            <img src="images/Vector_5.png" alt="site logo">
-        </div>
-        <nav id="navbar">
+    <header class="site-header">
+        <a class="site-logo" href="index.html" aria-label="Brianna Gordon home">
+            <img src="images/Vector_5_white.png" alt="Brianna Gordon B and G logo">
+        </a>
+        <nav class="navbar" aria-label="Main navigation">
             <a href="index.html">Home</a>
-            <a href="about.html">About</a>
+            <a href="about.html" aria-current="page">About</a>
             <a href="hobbies.html">Hobbies</a>
         </nav>
     </header>
-    
-    <div class="container">
-        <div class="card">
-            <div class="card-content">
-                <h1>Brianna Gordon</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-            <div class="card-content">
-                <img src="images/Profile.jpg" alt="Brianna Gordon Profile Picture">
-            </div>
-        </div>
-    </div>
-    <div id="fight-button">
-        <button>Fight Her Fight</button>
-    </div>
 
-    <div class="container">
-        <div class="thumbnail-card">
-            <h2>What She Loves</h2>
-            <div class="thumbnail">
-                <img src="images/Camp.jpg" alt="Brianna Camping">
-                <img src="images/Choir.jpg" alt="Brianna Choir">
-                <img src="images/Disney.jpg" alt="Brianna at Disneyland">
+    <main class="page-main">
+        <section class="about-intro content-width">
+            <div class="about-copy">
+                <p class="intro">A little about her</p>
+                <h1>Meet Brianna Gordon</h1>
+                <p class="lead">Brianna is outspoken, outgoing, funny, and completely comfortable being herself. She has a big personality, a strong sense of humor, and a way of making the things she cares about known.</p>
+                <p>She is also someone who puts a lot of heart into her interests. Music has been part of her life since elementary school, and she has continued to grow as a singer through years of choir. She enjoys musical theater, reading, LEGO, Star Wars, and Marvel. When she wants a change of pace, she is happy to get outside for camping or fishing, or to spend the day enjoying the excitement of a theme park.</p>
             </div>
+            <figure class="about-portrait">
+                <img src="images/Profile.jpg" alt="Portrait of Brianna Gordon">
+                <figcaption>Brianna Gordon</figcaption>
+            </figure>
+        </section>
+
+        <section class="biography-section">
+            <div class="content-width biography-copy">
+                <h2>Strength, advocacy, and looking ahead</h2>
+                <p>One important part of Brianna's story is living with type 1 diabetes. It is something she has to manage throughout the day, including while balancing school, activities, and time with friends and family. It can add challenges that other people may not see, but it has also connected her with a community of people who understand those experiences.</p>
+                <p>Brianna has used that connection to help others. As a youth ambassador with Phoenix Children's Hospital, she helps represent young people and families navigating type 1 diabetes. She also participates in the Breakthrough T1D Walk, an opportunity to come together, raise awareness, and support progress for the type 1 diabetes community. Her involvement is a reminder that advocacy does not have to look one particular way. Sometimes it starts with sharing your experience, showing up, and helping someone else feel less alone.</p>
+                <p>Looking toward the future, Brianna is interested in becoming a pediatric nurse. That goal fits the caring side of her personality and her firsthand understanding of how much support can matter when a young person is dealing with a health challenge. She has plenty of interests beyond that goal, and she is still figuring out where all of them may lead. For now, she is focused on enjoying the things she loves, continuing to grow, and being herself along the way.</p>
+                <p>Brianna's story is not defined by one diagnosis, one activity, or one future plan. It is a mix of humor, determination, creativity, music, adventure, and the people she wants to support. She is still writing the next chapters, and that is part of what makes her story worth sharing.</p>
+            </div>
+        </section>
+
+        <section class="advocacy-section content-width">
+            <div class="advocacy-copy">
+                <p class="intro">Support the cause</p>
+                <h2>Help move the fight forward.</h2>
+                <p>Brianna's advocacy is connected to organizations working alongside people and families affected by type 1 diabetes. Learn more about their work and ways to get involved.</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="https://www.breakthrought1d.org/" target="_blank" rel="noopener noreferrer">Fight Her Fight</a>
+                    <a class="button button-secondary" href="https://www.phoenixchildrens.org/" target="_blank" rel="noopener noreferrer">Phoenix Children's Hospital</a>
+                </div>
+            </div>
+            <figure class="advocacy-image">
+                <img src="images/Walk.jpg" alt="Brianna participating in a walk to support the type 1 diabetes community">
+                <figcaption>Showing up for the type 1 diabetes community</figcaption>
+            </figure>
+        </section>
+
+        <section class="loves-section">
+            <div class="content-width">
+                <p class="intro">Outside the everyday</p>
+                <h2>What She Loves</h2>
+                <div class="gallery-grid">
+                    <figure>
+                        <img src="images/Camp.jpg" alt="Brianna enjoying a camping trip">
+                        <figcaption>Camping and getting outdoors</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/Choir.jpg" alt="Brianna singing with choir">
+                        <figcaption>Singing and performing</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/Disney.jpg" alt="Brianna posing with the Hulk at a theme park">
+                        <figcaption>Theme parks and big adventures</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-name" href="index.html">Brianna Gordon</a>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="hobbies.html">Hobbies</a>
+            </nav>
+            <div class="footer-external">
+                <span>Learn more</span>
+                <a href="https://www.phoenixchildrens.org/" target="_blank" rel="noopener noreferrer">Phoenix Children's Hospital</a>
+                <a href="https://www.breakthrought1d.org/" target="_blank" rel="noopener noreferrer">Breakthrough T1D</a>
+            </div>
+            <p class="copyright">&copy; 2026 Brianna Gordon bioSite</p>
         </div>
-    </div>
-    <footer>
-        <ul id="footer-nav">
-            <li>Home</li>
-            <li>About</li>
-            <li>Hobbies</li>
-        </ul>
-        <ul id="external-links">
-            <li>PCH</li>
-            <li>Breakthrough T1D</li>
-        </ul>
     </footer>
-
-    
 </body>
 </html>

@@ -1,80 +1,96 @@
+<!--
+Mike Gordon
+CSD-340 bioSite
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CSD340 bioSite Assignment">
-    <meta name="keywords" content="submission, max-points">
-    <meta name="robots" content="nofollow">
+    <meta name="description" content="Explore some of Brianna Gordon's favorite hobbies, from camping and choir to theme parks.">
     <title>Brianna Gordon | Hobbies</title>
     <link rel="stylesheet" href="styling.css">
 </head>
 <body>
-    <header>
-        <div id="logo">
-            <img src="images/Vector_5.png" alt="site logo">
-        </div>
-        <nav id="navbar">
+    <header class="site-header">
+        <a class="site-logo" href="index.html" aria-label="Brianna Gordon home">
+            <img src="images/Vector_5_white.png" alt="Brianna Gordon B and G logo">
+        </a>
+        <nav class="navbar" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="hobbies.html">Hobbies</a>
+            <a href="hobbies.html" aria-current="page">Hobbies</a>
         </nav>
     </header>
-    
-    <div class="container">
-        <div class="card">
-            <div class="card-content">
-                <img src="images/Camp.jpg" alt="Brianna Camping">
-            </div>
-            <div class="card-content">
-                <h1>Camping</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-        </div>
-    </div>
-    <div class="container">
-        <div class="card">
-            <div class="card-content">
-                <h1>Singing Choir</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-                </div>
-                <div class="card-content">
-                    <img src="images/Choir.jpg" alt="">
-                </div>
-        </div>
-    </div>
-    <div class="container">
-        <div class="card">
-            <div class="card-content">
-                <img src="images/Disney.jpg" alt="Brianna posing with The Hulk at Disneyland">
-            </div>
-            <div class="card-content">
-                <h1>Theme Parks!</h1>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-        </div>
-    </div>
-    <footer>
-        <ul id="footer-nav">
-            <li>Home</li>
-            <li>About</li>
-            <li>Hobbies</li>
-        </ul>
-        <ul id="external-links">
-            <li>PCH</li>
-            <li>Breakthrough T1D</li>
-        </ul>
-    </footer>
 
-    
+    <main class="page-main">
+        <section class="page-heading content-width">
+            <p class="intro">A few favorite things</p>
+            <h1>How Brianna Spends Her Time</h1>
+            <p class="lead">Some of her favorite activities let her be creative, some get her outdoors, and some are all about having fun.</p>
+        </section>
+
+        <section class="hobby-list content-width" aria-label="Brianna's hobbies">
+            <article class="hobby-row">
+                <figure class="hobby-image">
+                    <img src="images/Camp.jpg" alt="Brianna enjoying time at a campsite">
+                    <figcaption>Time outside and away from the usual routine</figcaption>
+                </figure>
+                <div class="hobby-copy">
+                    <p class="intro">Fresh air and adventure</p>
+                    <h2>Camping and Fishing</h2>
+                    <p>Camping and fishing give Brianna a chance to slow things down and enjoy being outside. A trip outdoors offers a different kind of fun from the busy schedule of school and activities. Whether it is spending time around camp or enjoying a quiet moment by the water, she gets to relax, take in her surroundings, and make memories with the people along for the trip.</p>
+                </div>
+            </article>
+
+            <article class="hobby-row hobby-row-reverse">
+                <figure class="hobby-image">
+                    <img src="images/Choir.jpg" alt="Brianna taking part in a choir performance">
+                    <figcaption>Music has been part of her life since fourth grade</figcaption>
+                </figure>
+                <div class="hobby-copy">
+                    <p class="intro">Finding her voice</p>
+                    <h2>Choir and Music</h2>
+                    <p>Brianna has been singing in choir since fourth grade, and music has become an important part of her life. She enjoys the experience of singing with other people, learning new music, and seeing how much she can improve. Musical theater is another interest, bringing together the music, storytelling, and performance she enjoys. Choir gives her a place to keep building confidence and sharing her voice.</p>
+                </div>
+            </article>
+
+            <article class="hobby-row">
+                <figure class="hobby-image">
+                    <img src="images/Disney.jpg" alt="Brianna posing with the Hulk at a theme park">
+                    <figcaption>A day at a theme park is always an adventure</figcaption>
+                </figure>
+                <div class="hobby-copy">
+                    <p class="intro">A little excitement</p>
+                    <h2>Theme Parks</h2>
+                    <p>Brianna loves theme parks, especially the atmosphere, attractions, and larger-than-life experiences. A visit is a chance to explore, laugh, try something exciting, and spend time with family. Disney and other parks bring together several things she enjoys: favorite characters, memorable experiences, and a full day of fun. It is hard to go wrong with a day built around adventure.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="more-interests">
+            <div class="content-width">
+                <h2>And There Is More...</h2>
+                <p>When she is not camping, singing, or visiting a theme park, Brianna also enjoys reading, building with LEGO, shopping, and getting into her favorite Star Wars and Marvel stories. She has a wide range of interests, and she is always ready to find something new to enjoy.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-name" href="index.html">Brianna Gordon</a>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="hobbies.html">Hobbies</a>
+            </nav>
+            <div class="footer-external">
+                <span>Learn more</span>
+                <a href="https://www.phoenixchildrens.org/" target="_blank" rel="noopener noreferrer">Phoenix Children's Hospital</a>
+                <a href="https://www.breakthrought1d.org/" target="_blank" rel="noopener noreferrer">Breakthrough T1D</a>
+            </div>
+            <p class="copyright">&copy; 2026 Brianna Gordon bioSite</p>
+        </div>
+    </footer>
 </body>
 </html>

@@ -3,74 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CSD340 bioSite Assignment">
-    <meta name="keywords" content="submission, max-points">
-    <meta name="robots" content="nofollow">
+    <meta name="description" content="Meet Brianna Gordon and learn about her interests, experiences, and the causes she supports.">
     <title>Brianna Gordon | Home</title>
     <link rel="stylesheet" href="styling.css">
 </head>
 <body>
-    <header>
-        <div id="logo">
-            <img src="images/Vector_5.png" alt="site logo">
-        </div>
-        <nav id="navbar">
-            <a href="index.html">Home</a>
+    <header class="site-header">
+        <a class="site-logo" href="index.html">
+            <img src="images/Vector_5_white.png" alt="Brianna Gordon logo">
+        </a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
             <a href="about.html">About</a>
             <a href="hobbies.html">Hobbies</a>
         </nav>
     </header>
-    
-    <div class="hero-image">
-        <img src="images/Strength.jpg" alt="">        
-    </div>
-    <div id="name-banner">
-        <h1>
-            Brianna
-            <img class="small-logo" src="images/Vector_5.png" alt="Site Logo">
-            Gordon
-        </h1>
-    </div>
-    <div class="container">
-        <div class="card">
-            <div class="card-content">
-                <img src="images/Ambassador.jpg" alt="">
-                <h2>title</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-            <div class="card-content">
-                <img src="images/flat-lay-composition-toys.jpg" alt="">
-                <h2>title</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-            <div class="card-content">
-                <img src="images/Walk.jpg" alt="">
-                <h2>title</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                    Consequatur, sit. Optio commodi aliquam, quod atque 
-                    voluptatum nesciunt dicta officiis veritatis labore ipsam, 
-                    possimus fugit magnam minima hic reprehenderit incidunt corrupti.</p>
-            </div>
-        </div>
-    </div>
-    <footer>
-        <ul id="footer-nav">
-            <li>Home</li>
-            <li>About</li>
-            <li>Hobbies</li>
-        </ul>
-        <ul id="external-links">
-            <li>PCH</li>
-            <li>Breakthrough T1D</li>
-        </ul>
-    </footer>
 
-    
+    <main>
+        <section class="hero">
+            <img class="hero-image" src="images/Strength.jpg" alt="Brianna and friends taking a flexing pose.">
+            <div class="hero-shade"></div>
+            <div class="hero-title">
+                <h1 id="home-title">Brianna <span class="name-mark"><img src="images/Vector_5_white.png" alt=""></span> Gordon</h1>
+                <p>Big personality. Strong voice. A life full of things to love.</p>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <p class="intro">GET TO KNOW BRIANNA</p>
+            <h2>One of a kind, and never afraid to be herself.</h2>
+            <p>Brianna is outgoing, funny, creative, and always ready to share what she cares about. 
+                Whether she is singing with her choir, heading out on an adventure, or spending a day 
+                at a theme park, she brings plenty of energy and personality along with her.</p>
+        </section>
+
+        <section class="feature-section content-width">
+
+            <!-- Cards show images and text related to linked pages -->
+            <div class="feature-card">
+                <figure>
+                    <img src="images/Ambassador.jpg" alt="Brianna representing her work as a youth ambassador">
+                    <figcaption>Using her voice to support others</figcaption>
+                </figure>
+                <div class="feature-text">
+                    <h2>Making a Difference</h2>
+                    <p>As a youth ambassador with Phoenix Children's Hospital, Brianna helps bring 
+                        attention to the experiences of young people and families affected by type 1 
+                        diabetes.</p>
+                    <a class="text-link" href="about.html">Learn more about Brianna</a>
+                </div>
+            </div>
+
+            <article class="feature-card">
+                <figure>
+                    <img src="images/flat-lay-composition-toys.jpg" alt="A collection of toys and creative things to build and explore">
+                    <figcaption>Creativity, curiosity, and a little bit of fun</figcaption>
+                </figure>
+                <div class="feature-text">
+                    <h2>Always Curious</h2>
+                    <p>From LEGO builds and favorite stories to music and movies, Brianna enjoys finding 
+                        new interests and getting completely into the things she loves.</p>
+                    <a class="text-link" href="hobbies.html">Explore her hobbies</a>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <figure>
+                    <img src="images/Walk.jpg" alt="Brianna taking part in a community awareness walk">
+                    <figcaption>Walking together for a cause</figcaption>
+                </figure>
+                <div class="feature-text">
+                    <h2>Standing Together</h2>
+                    <p>Brianna takes part in the Breakthrough T1D community and its efforts to support 
+                        families, build awareness, and move research forward.</p>
+                    <a class="text-link" href="https://www.breakthrought1d.org/" target="_blank">
+                        Visit Breakthrough T1D</a>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-name" href="index.html">Brianna Gordon</a>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="hobbies.html">Hobbies</a>
+            </nav>
+            <div class="footer-external">
+                <span>Learn more</span>
+                <a href="https://www.phoenixchildrens.org/" target="_blank">Phoenix Children's Hospital</a>
+                <a href="https://www.breakthrought1d.org/" target="_blank">Breakthrough T1D</a>
+            </div>
+            <p class="copyright">&copy; 2026 Brianna Gordon bioSite</p>
+        </div>
+    </footer>
 </body>
 </html>
