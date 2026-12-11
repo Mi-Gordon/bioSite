@@ -75,7 +75,7 @@ a {
 
 .intro {
     color: var(--teal);
-    font-size: 18px;
+    font-size: 30px;
     font-weight: 700;
     letter-spacing: 1.5px;
     line-height: 1.4;
@@ -238,7 +238,7 @@ a {
 figcaption {
     padding: 10px 14px;
     color: var(--charcoal);
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -308,7 +308,7 @@ figcaption {
 }
 
 .biography-section {
-    padding: 76px 0;
+    padding: 80px 0;
     background: var(--soft-blue);
 }
 
@@ -522,3 +522,48 @@ figcaption {
     font-size: 13px;
 }
 
+/* Responsive Design Tablet*/
+@media screen and (max-width: 1024px) {
+
+    .content-width,
+    .hero-title {
+        width: 90%;
+    }
+
+    .navbar {
+        gap: 20px;
+    }
+
+    .about-intro,
+    .advocacy-section {
+        gap: 30px;
+    }
+
+    .hobby-row {
+        gap: 25px;
+    }
+}
+
+
+/* Responsive Design Mobile*/
+@media screen and (max-width: 767px) {
+
+    /* Stack content vertically */
+    .about-intro,
+    .advocacy-section,
+    .hobby-row {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-section,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Prevent image cropping */
+    .about-portrait img,
+    .advocacy-image img,
+    .hobby-image img {
+        height: auto;
+    }
+}
